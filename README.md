@@ -49,9 +49,9 @@ This project provides a comprehensive Java implementation of a graph system usin
 6.  **DFS limitations:** Danger of StackOverflow errors on heavily sequential, deep linear graphs.
 
 ## E. Screenshots
-*   `docs/screenshots/graph_structure.png`
-*   `docs/screenshots/traversals.png`
-*   `docs/screenshots/dijkstra_bonus.png`
+*   `recent\graph_traversal1.png`
+*   `recent\graph_traversal2.png`
+*   `recent\graph_traversal3.png`
 
 ## F. Reflection
 Through implementing this system, I strengthened my understanding of how low-level operations affect algorithmic runtimes. Comparing the layered approach of BFS with the aggressive deep diving of DFS clearly illustrated how memory layout (Queue vs Stack) changes traversal characteristics. The biggest challenge was adjusting the core `Edge` and `Graph` classes to support the bonus Dijkstra feature without breaking standard BFS/DFS execution paths, which was resolved using constructor overloading.
